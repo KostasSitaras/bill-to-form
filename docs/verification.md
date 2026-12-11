@@ -41,3 +41,9 @@
 Προστέθηκε στατική έκδοση με `VITE_PUBLIC_DEMO=true` και base path `/bill-to-form/`. Ελέγχθηκε στον browser στο αντίστοιχο τοπικό URL: φόρτωση πρωτότυπου συνθετικού δείγματος Β, προειδοποίηση διεύθυνσης, επιβεβαίωση και προσομοίωση υποβολής στη μνήμη. Δεν κλήθηκε backend ή μοντέλο και δεν παρατηρήθηκαν console errors. Τα αρχικά PDF και οι χειροκίνητες ετικέτες της άσκησης δεν περιλαμβάνονται στο δημόσιο export.
 
 Δεν υπάρχει τοπικά εγκατεστημένο Docker. Το workflow `.github/workflows/verify-and-publish.yml` περιλαμβάνει πραγματικό build και smoke test container σε standard Linux GitHub runner. Μέχρι να εκτελεστεί επιτυχώς το workflow, ο έλεγχος Docker παραμένει εκκρεμής. Οι εργασίες Pages εκτελούνται μόνο μετά από επιτυχημένους ελέγχους.
+
+## Επιτυχής δημοσίευση — 11/12/2026
+
+Το [GitHub Actions run #1](https://github.com/KostasSitaras/bill-to-form/actions/runs/48778416573), για commit `6a0524f1d4e959fade58801c9cfe9557e64f1d86`, ολοκληρώθηκε επιτυχώς: offline pytest, frontend build, Docker build, HTTP smoke test του container για τα τρία δημόσια δείγματα, επιβεβαιωμένες υποβολές και προστασία διπλοκαταχώρισης, static build και Pages deployment. Αυτό κλείνει την παραπάνω εκκρεμότητα ελέγχου Docker στο CI· Docker δεν εγκαταστάθηκε τοπικά.
+
+Ελέγχθηκε επίσης το [δημοσιευμένο demo](https://kostassitaras.github.io/bill-to-form/) στον browser: δείγμα Β, διαφορετική διεύθυνση αποστολής/παροχής, διόρθωση ονόματος, επιβεβαίωση και επιτυχής προσομοίωση υποβολής. Δεν εμφανίστηκαν console errors/warnings στη συγκεκριμένη ροή. Δεν έγιναν κλήσεις μοντέλου και οι πραγματικές μετρήσεις API παραμένουν εκκρεμείς.
