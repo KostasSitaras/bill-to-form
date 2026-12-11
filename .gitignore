@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+data/
+tmp/
+*.pdf
+results/live/
+*.zip
+*.tsbuildinfo
+pytest-cache-files-*/
+checkpoint.json
+evaluation/private_ground_truth.json
+docs/interview.txt
+frontend/public/THIRD_PARTY_NOTICES.txt

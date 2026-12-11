@@ -1,0 +1,16 @@
+{
+  "status": "not_submission_ready",
+  "reason": "This portfolio includes an offline demo and a live-API implementation, but no empirical model benchmark. Live API calls are disabled by default and require an authorized provider account.",
+  "live_calls_executed": 0,
+  "model_accuracy_measured": false,
+  "latency_measured": false,
+  "token_usage_measured": false,
+  "eur_cost_measured": false,
+  "manual_expected_values": "evaluation/ground_truth.json",
+  "pending_deliverables": [
+    "Three actual model extraction JSON files with latency, input/output token usage and EUR cost calculations",
+    "Empirical model comparison",
+    "Documented USD to EUR exchange rate and date",
+    "Docker execution check"
+  ]
+}

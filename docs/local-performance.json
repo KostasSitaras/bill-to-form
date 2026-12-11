@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-11",
+  "scope": "Loopback HTTP only; not mobile network, CPU throttling, LCP, INP or model latency.",
+  "initial_documents": [
+    {
+      "path": "/",
+      "wire_bytes": 443,
+      "encoding": "identity",
+      "milliseconds": 49.67,
+      "cache_control": "no-cache",
+      "set_cookie": false
+    },
+    {
+      "path": "/assets/index-BSfjknR5.js",
+      "wire_bytes": 74667,
+      "encoding": "gzip",
+      "milliseconds": 22.64,
+      "cache_control": "public, max-age=31536000, immutable",
+      "set_cookie": false,
+      "uncompressed_bytes": 238450
+    },
+    {
+      "path": "/assets/index-BKPUFOD_.css",
+      "wire_bytes": 3758,
+      "encoding": "gzip",
+      "milliseconds": 13.96,
+      "cache_control": "public, max-age=31536000, immutable",
+      "set_cookie": false,
+      "uncompressed_bytes": 13268
+    }
+  ],
+  "initial_wire_bytes": 78868,
+  "html_median_milliseconds_5_requests": 5.64,
+  "initial_pdf_renderer_requested": false,
+  "live_api_enabled": false
+}

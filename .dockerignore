@@ -1,0 +1,14 @@
+.git
+.env
+.venv
+data
+tmp
+frontend/node_modules
+frontend/dist
+frontend/*.tsbuildinfo
+*.pdf
+*.zip
+results/live
+tests
+checkpoint.json
+evaluation/private_ground_truth.json

@@ -1,0 +1,115 @@
+[
+  {
+    "id": "1",
+    "filename": "portfolio-example-1.pdf",
+    "provider": "Δείγμα Α",
+    "label_source": "original_synthetic_portfolio_fixture",
+    "expected_extraction": {
+      "document_type": "electricity_bill",
+      "multiple_supplies": false,
+      "full_name": {
+        "value": "ΔΟΚΙΜΑΣΤΙΚΟΣ ΧΡΗΣΤΗΣ Α",
+        "page": 1,
+        "evidence": "ΔΟΚΙΜΑΣΤΙΚΟΣ ΧΡΗΣΤΗΣ Α"
+      },
+      "address": {
+        "value": "ΟΔΟΣ ΔΟΚΙΜΗΣ 10",
+        "page": 1,
+        "evidence": "ΟΔΟΣ ΔΟΚΙΜΗΣ 10"
+      },
+      "postal_code": {
+        "value": "00000",
+        "page": 1,
+        "evidence": "00000"
+      },
+      "city": {
+        "value": "ΠΟΛΗ ΔΟΚΙΜΗΣ",
+        "page": 1,
+        "evidence": "ΠΟΛΗ ΔΟΚΙΜΗΣ"
+      },
+      "supply_number": {
+        "value": "0 00000001-00 0",
+        "page": 1,
+        "evidence": "0 00000001-00 0"
+      },
+      "mailing_address": "ΟΔΟΣ ΔΟΚΙΜΗΣ 10, 00000 ΠΟΛΗ ΔΟΚΙΜΗΣ",
+      "warnings": []
+    }
+  },
+  {
+    "id": "2",
+    "filename": "portfolio-example-2.pdf",
+    "provider": "Δείγμα Β",
+    "label_source": "original_synthetic_portfolio_fixture",
+    "expected_extraction": {
+      "document_type": "electricity_bill",
+      "multiple_supplies": false,
+      "full_name": {
+        "value": "ΔΟΚΙΜΑΣΤΙΚΟΣ ΧΡΗΣΤΗΣ Β",
+        "page": 1,
+        "evidence": "ΔΟΚΙΜΑΣΤΙΚΟΣ ΧΡΗΣΤΗΣ Β"
+      },
+      "address": {
+        "value": "ΟΔΟΣ ΔΟΚΙΜΗΣ 22",
+        "page": 1,
+        "evidence": "ΟΔΟΣ ΔΟΚΙΜΗΣ 22"
+      },
+      "postal_code": {
+        "value": "00000",
+        "page": 1,
+        "evidence": "00000"
+      },
+      "city": {
+        "value": "ΠΟΛΗ ΔΟΚΙΜΗΣ",
+        "page": 1,
+        "evidence": "ΠΟΛΗ ΔΟΚΙΜΗΣ"
+      },
+      "supply_number": {
+        "value": "0 00000002-00 0",
+        "page": 1,
+        "evidence": "0 00000002-00 0"
+      },
+      "mailing_address": "ΟΔΟΣ ΔΟΚΙΜΗΣ 14, 00000 ΠΟΛΗ ΔΟΚΙΜΗΣ",
+      "warnings": [
+        "Η διεύθυνση αποστολής είναι ΟΔΟΣ ΔΟΚΙΜΗΣ 14, ενώ η παροχή βρίσκεται στην ΟΔΟ ΔΟΚΙΜΗΣ 22."
+      ]
+    }
+  },
+  {
+    "id": "3",
+    "filename": "portfolio-example-3.pdf",
+    "provider": "Δείγμα Γ",
+    "label_source": "original_synthetic_portfolio_fixture",
+    "expected_extraction": {
+      "document_type": "electricity_bill",
+      "multiple_supplies": false,
+      "full_name": {
+        "value": "ΔΟΚΙΜΑΣΤΙΚΟΣ ΧΡΗΣΤΗΣ Γ",
+        "page": 1,
+        "evidence": "ΔΟΚΙΜΑΣΤΙΚΟΣ ΧΡΗΣΤΗΣ Γ"
+      },
+      "address": {
+        "value": "ΟΔΟΣ ΔΟΚΙΜΗΣ 30",
+        "page": 1,
+        "evidence": "ΟΔΟΣ ΔΟΚΙΜΗΣ 30"
+      },
+      "postal_code": {
+        "value": "00000",
+        "page": 1,
+        "evidence": "00000"
+      },
+      "city": {
+        "value": "ΠΟΛΗ ΔΟΚΙΜΗΣ",
+        "page": 1,
+        "evidence": "ΠΟΛΗ ΔΟΚΙΜΗΣ"
+      },
+      "supply_number": {
+        "value": "0 00000003-00 0",
+        "page": 1,
+        "evidence": "0 00000003-00 0"
+      },
+      "mailing_address": "ΟΔΟΣ ΔΟΚΙΜΗΣ 30, 00000 ΠΟΛΗ ΔΟΚΙΜΗΣ",
+      "warnings": []
+    }
+  }
+]
